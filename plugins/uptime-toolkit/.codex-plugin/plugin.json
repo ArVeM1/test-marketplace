@@ -1,0 +1,14 @@
+{
+  "name": "uptime-toolkit",
+  "version": "0.1.0",
+  "description": "Project workflows for developing and reviewing the uptime application.",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Uptime Toolkit",
+    "shortDescription": "Uptime project workflows",
+    "longDescription": "Review changes, verify the UI, follow Python and React practices, create commits, and prepare standups for the uptime project.",
+    "developerName": "Uptime project",
+    "category": "Developer Tools",
+    "capabilities": []
+  }
+}
